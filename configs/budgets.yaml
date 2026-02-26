@@ -1,0 +1,9 @@
+country: South Africa
+base_urls:
+  2026_review_local: data/BudgetReview_2026.pdf
+  2025_review: https://www.parliament.gov.za/storage/app/media/Docs/budgt/01dx3n75h5hogcy6zuarhlcrksdzkwc7r5.pdf
+  2024_review: https://www.treasury.gov.za/documents/national%20budget/2024/review/FullBR.pdf
+  2023_review: https://www.treasury.gov.za/documents/national%20budget/2023/review/FullBR.pdf
+global_sources:
+  imf_weo_update_jan_2026: https://www.imf.org/en/publications/weo/issues/2026/01/19/world-economic-outlook-update-january-2026
+  iif_global_debt_feb_2026_reuters: https://www.reuters.com/business/finance/government-spending-lifts-global-debt-record-348-trillion-2025-says-iif-2026-02-25/

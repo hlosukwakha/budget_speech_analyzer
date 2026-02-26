@@ -1,0 +1,66 @@
+[
+  {
+    "year": 2023,
+    "gdp_growth_2026": null,
+    "gdp_growth_2028": null,
+    "cpi_2026": null,
+    "deficit_2025_26_pct_gdp": null,
+    "deficit_2028_29_pct_gdp": null,
+    "debt_2025_26_pct_gdp": null,
+    "debt_2028_29_pct_gdp": null,
+    "tax_to_gdp_2025_26": null,
+    "notes": {
+      "inflation_target": false,
+      "withdraw_tax_increase": false,
+      "fiscal_anchor": false
+    }
+  },
+  {
+    "year": 2024,
+    "gdp_growth_2026": null,
+    "gdp_growth_2028": null,
+    "cpi_2026": null,
+    "deficit_2025_26_pct_gdp": null,
+    "deficit_2028_29_pct_gdp": null,
+    "debt_2025_26_pct_gdp": null,
+    "debt_2028_29_pct_gdp": null,
+    "tax_to_gdp_2025_26": null,
+    "notes": {
+      "inflation_target": false,
+      "withdraw_tax_increase": false,
+      "fiscal_anchor": false
+    }
+  },
+  {
+    "year": 2025,
+    "gdp_growth_2026": null,
+    "gdp_growth_2028": null,
+    "cpi_2026": null,
+    "deficit_2025_26_pct_gdp": null,
+    "deficit_2028_29_pct_gdp": null,
+    "debt_2025_26_pct_gdp": null,
+    "debt_2028_29_pct_gdp": null,
+    "tax_to_gdp_2025_26": null,
+    "notes": {
+      "inflation_target": false,
+      "withdraw_tax_increase": false,
+      "fiscal_anchor": false
+    }
+  },
+  {
+    "year": 2026,
+    "gdp_growth_2026": 1.6,
+    "gdp_growth_2028": 2.0,
+    "cpi_2026": 3.4,
+    "deficit_2025_26_pct_gdp": null,
+    "deficit_2028_29_pct_gdp": null,
+    "debt_2025_26_pct_gdp": 78.9,
+    "debt_2028_29_pct_gdp": 76.5,
+    "tax_to_gdp_2025_26": null,
+    "notes": {
+      "inflation_target": true,
+      "withdraw_tax_increase": true,
+      "fiscal_anchor": true
+    }
+  }
+]

@@ -1,0 +1,5 @@
+year,gdp_growth_2026,gdp_growth_2028,cpi_2026,deficit_2025_26_pct_gdp,deficit_2028_29_pct_gdp,debt_2025_26_pct_gdp,debt_2028_29_pct_gdp,tax_to_gdp_2025_26,notes
+2023,,,,,,,,,"{'inflation_target': False, 'withdraw_tax_increase': False, 'fiscal_anchor': False}"
+2024,,,,,,,,,"{'inflation_target': False, 'withdraw_tax_increase': False, 'fiscal_anchor': False}"
+2025,,,,,,,,,"{'inflation_target': False, 'withdraw_tax_increase': False, 'fiscal_anchor': False}"
+2026,1.6,2.0,3.4,,,78.9,76.5,,"{'inflation_target': True, 'withdraw_tax_increase': True, 'fiscal_anchor': True}"

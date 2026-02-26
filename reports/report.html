@@ -1,0 +1,186 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset='utf-8'/>
+  <title>Budget Analysis Report</title>
+  <style>
+    body{font-family: Arial, sans-serif; margin: 24px; line-height: 1.4;}
+    table{border-collapse: collapse; width: 100%; margin: 16px 0;}
+    th,td{border:1px solid #ddd; padding:8px; font-size: 14px;}
+    th{background:#f4f4f4; text-align:left;}
+    h1,h2{margin-top:24px;}
+    code{background:#f7f7f7; padding:2px 4px;}
+  </style>
+</head>
+<body>
+  <h1>Budget Speech / Budget Review Analysis (SA)</h1>
+
+  <h2>KPI panel</h2>
+  <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>year</th>
+      <th>gdp_growth_2026</th>
+      <th>gdp_growth_2028</th>
+      <th>cpi_2026</th>
+      <th>deficit_2025_26_pct_gdp</th>
+      <th>deficit_2028_29_pct_gdp</th>
+      <th>debt_2025_26_pct_gdp</th>
+      <th>debt_2028_29_pct_gdp</th>
+      <th>tax_to_gdp_2025_26</th>
+      <th>notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2023</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>{'inflation_target': False, 'withdraw_tax_increase': False, 'fiscal_anchor': False}</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>{'inflation_target': False, 'withdraw_tax_increase': False, 'fiscal_anchor': False}</td>
+    </tr>
+    <tr>
+      <td>2025</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>{'inflation_target': False, 'withdraw_tax_increase': False, 'fiscal_anchor': False}</td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>1.6</td>
+      <td>2.0</td>
+      <td>3.4</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>78.9</td>
+      <td>76.5</td>
+      <td>NaN</td>
+      <td>{'inflation_target': True, 'withdraw_tax_increase': True, 'fiscal_anchor': True}</td>
+    </tr>
+  </tbody>
+</table>
+
+  <h2>Thematic emphasis</h2>
+  <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>year</th>
+      <th>2023</th>
+      <th>2024</th>
+      <th>2025</th>
+      <th>2026</th>
+    </tr>
+    <tr>
+      <th>theme</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>digital_finance</th>
+      <td>329</td>
+      <td>358</td>
+      <td>331</td>
+      <td>314</td>
+    </tr>
+    <tr>
+      <th>fiscal_sustainability</th>
+      <td>220</td>
+      <td>183</td>
+      <td>145</td>
+      <td>162</td>
+    </tr>
+    <tr>
+      <th>tax_policy</th>
+      <td>111</td>
+      <td>123</td>
+      <td>173</td>
+      <td>122</td>
+    </tr>
+    <tr>
+      <th>water</th>
+      <td>44</td>
+      <td>58</td>
+      <td>120</td>
+      <td>110</td>
+    </tr>
+    <tr>
+      <th>social_wage</th>
+      <td>41</td>
+      <td>94</td>
+      <td>92</td>
+      <td>77</td>
+    </tr>
+    <tr>
+      <th>transport_logistics</th>
+      <td>69</td>
+      <td>85</td>
+      <td>51</td>
+      <td>63</td>
+    </tr>
+    <tr>
+      <th>local_government</th>
+      <td>34</td>
+      <td>30</td>
+      <td>38</td>
+      <td>45</td>
+    </tr>
+    <tr>
+      <th>energy</th>
+      <td>125</td>
+      <td>43</td>
+      <td>52</td>
+      <td>41</td>
+    </tr>
+    <tr>
+      <th>climate_finance</th>
+      <td>21</td>
+      <td>34</td>
+      <td>38</td>
+      <td>22</td>
+    </tr>
+  </tbody>
+</table>
+
+  <h2>Global sources</h2>
+  <ul>
+  
+    <li><b>imf_weo_update_jan_2026</b>: <a href="https://www.imf.org/en/publications/weo/issues/2026/01/19/world-economic-outlook-update-january-2026">https://www.imf.org/en/publications/weo/issues/2026/01/19/world-economic-outlook-update-january-2026</a></li>
+  
+    <li><b>iif_global_debt_feb_2026_reuters</b>: <a href="https://www.reuters.com/business/finance/government-spending-lifts-global-debt-record-348-trillion-2025-says-iif-2026-02-25/">https://www.reuters.com/business/finance/government-spending-lifts-global-debt-record-348-trillion-2025-says-iif-2026-02-25/</a></li>
+  
+  </ul>
+
+  <h2>Method notes</h2>
+  <ul>
+    <li>Heuristic KPI extraction via regex; adjust patterns in <code>src/extract/kpi_extract.py</code>.</li>
+    <li>Theme counts are keyword-based; extend in <code>src/nlp/themes.py</code>.</li>
+  </ul>
+</body>
+</html>

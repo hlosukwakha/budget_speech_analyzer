@@ -1,0 +1,37 @@
+theme,count,top_hits,year
+digital_finance,329,AI:326; digital:3,2023
+fiscal_sustainability,220,debt:137; deficit:44; debt-service:30; primary surplus:9,2023
+energy,125,Eskom:59; electricity:36; renewable:15; load-shedding:6; transmission:5,2023
+tax_policy,111,VAT:40; personal income tax:24; excise:24; fuel levy:14; corporate income tax:9,2023
+transport_logistics,69,ports:23; rail:16; freight:13; Transnet:10; logistics:7,2023
+water,44,infrastructure:37; water:6; sanitation:1,2023
+social_wage,41,health:21; social wage:10; grants:4; social protection:4; basic education:2,2023
+local_government,34,municipal:15; local government:13; equitable share:6,2023
+climate_finance,21,carbon:11; transition:6; green:2; climate:1; resilience:1,2023
+digital_finance,358,AI:354; digital:4,2024
+fiscal_sustainability,183,debt:107; debt-service:42; deficit:27; fiscal anchor:4; primary surplus:3,2024
+tax_policy,123,VAT:55; excise:28; personal income tax:17; fuel levy:14; corporate income tax:9,2024
+social_wage,94,health:45; social protection:16; grants:12; social wage:11; basic education:10,2024
+transport_logistics,85,ports:35; rail:22; freight:12; logistics:10; Transnet:6,2024
+water,58,infrastructure:36; water:18; sanitation:3; licence:1,2024
+energy,43,electricity:19; Eskom:11; renewable:6; load-shedding:5; transmission:2,2024
+climate_finance,34,carbon:21; climate:7; resilience:3; green:2; transition:1,2024
+local_government,30,municipal:13; local government:11; equitable share:6,2024
+digital_finance,331,AI:325; digital:6,2025
+tax_policy,173,VAT:94; personal income tax:28; excise:26; fuel levy:17; corporate income tax:8,2025
+fiscal_sustainability,145,debt:80; debt-service:31; deficit:21; primary surplus:7; fiscal anchor:6,2025
+water,120,infrastructure:91; water:27; sanitation:2,2025
+social_wage,92,health:44; grants:22; social wage:9; social protection:9; basic education:8,2025
+energy,52,electricity:32; Eskom:6; renewable:5; grid:3; transmission:3,2025
+transport_logistics,51,ports:24; rail:16; logistics:6; Transnet:3; freight:2,2025
+local_government,38,municipal:19; local government:14; equitable share:5,2025
+climate_finance,38,carbon:27; climate:4; transition:3; green:2; resilience:2,2025
+digital_finance,314,AI:310; digital:4,2026
+fiscal_sustainability,162,debt:98; debt-service:26; deficit:25; primary surplus:9; fiscal anchor:4,2026
+tax_policy,122,VAT:55; personal income tax:22; excise:22; fuel levy:12; corporate income tax:11,2026
+water,110,infrastructure:65; water:37; sanitation:6; licence:2,2026
+social_wage,77,health:41; grants:15; basic education:9; social wage:7; social protection:5,2026
+transport_logistics,63,ports:26; rail:15; logistics:10; Transnet:8; freight:4,2026
+local_government,45,local government:19; municipal:18; equitable share:8,2026
+energy,41,electricity:23; Eskom:6; transmission:5; grid:3; renewable:3,2026
+climate_finance,22,carbon:13; transition:4; climate:3; resilience:2,2026
